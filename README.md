@@ -79,12 +79,12 @@ May 2026 – Present | Cairo, Egypt
 
 ## Education & certification 🎓
 
-- **Bachelor's degree, Management Information Systems** — Taiba Higher Institute, 2024
-- **CCNA** — Cisco, in progress, exam targeted 2027
+- **Bachelor's degree, Management Information Systems**, Taiba Higher Institute, 2024
+- **CCNA**, Cisco, in progress, exam targeted 2027
 
 ## Featured 📁
 
-- [Portfolio](https://mohamedalaa272.github.io/portfolio/) — my CV and work, built and hosted as a GitHub Pages site ([source](https://github.com/mohamedalaa272/portfolio))
+- [Portfolio](https://mohamedalaa272.github.io/portfolio/): my CV and work, built and hosted as a GitHub Pages site ([source](https://github.com/mohamedalaa272/portfolio))
 
 ## Contact 📫
 
